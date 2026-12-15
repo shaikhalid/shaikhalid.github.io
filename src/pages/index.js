@@ -10,7 +10,7 @@ export default function Index() {
       <Helmet>
         <html lang="en" />
         <title>Khalid Shaikh</title>
-        <meta name="description" content="Khalid Shaikh — Machine Learning Engineer at Apple. Research in large language models, efficient machine learning, and robotics." />
+        <meta name="description" content="Khalid Shaikh — Machine Learning Engineer at Apple. Research in efficient language models, online learning, knowledge distillation, and retrieval and ranking." />
         <meta name="viewport" content="width=device-width, initial-scale=1" />
         <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&family=Roboto:wght@300;400;500;700&display=swap" />
         <style>{content.css}</style>
